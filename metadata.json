@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of MediConnect E-Health Platform",
+  "description": "A comprehensive e-health solution featuring AI symptom checking, remote patient monitoring dashboards, and an interactive business model canvas.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
